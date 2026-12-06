@@ -18,8 +18,7 @@ export default function AjudaFamiliarPage() {
   }, [golpe]);
 
   useEffect(() => {
-    document.title =
-      'Avisar um Familiar e Anotar Dados | Caí em um golpe. E agora?';
+    document.title = 'Avisar um Familiar e Anotar Dados | VeriFix';
     const text = [
       'Ferramentas práticas de apoio.',
       golpe ? `Situação selecionada: ${golpe.titulo}.` : '',

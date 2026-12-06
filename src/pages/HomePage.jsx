@@ -10,7 +10,7 @@ export default function HomePage() {
   const { registerPageSpeechText } = useAccessibility();
 
   useEffect(() => {
-    document.title = 'Caí em um golpe. E agora?';
+    document.title = 'VeriFix';
 
     const speechText = [
       'Caí em um golpe. E agora?',

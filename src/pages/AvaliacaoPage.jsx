@@ -17,7 +17,7 @@ export default function AvaliacaoPage() {
   }, [golpe]);
 
   useEffect(() => {
-    document.title = 'Avaliar o Guia | Caí em um golpe. E agora?';
+    document.title = 'Avaliar o Guia | VeriFix';
     return registerPageSpeechText(
       'Avaliar o Guia. Suas respostas são anônimas e ajudam nossa pesquisa a melhorar este guia para pessoas que passaram por golpes digitais. Você vai responder sobre o cenário consultado, seu perfil, nota de clareza de 1 a 5, nota de utilidade de 1 a 5, se conseguiu usar o site sozinho, duas perguntas rápidas sobre os cuidados importantes e um espaço opcional para sugestões.'
     );

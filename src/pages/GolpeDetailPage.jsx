@@ -65,13 +65,13 @@ export default function GolpeDetailPage() {
   // Registra o texto estruturado para o botão global "Ouvir esta página"
   useEffect(() => {
     if (!golpe) {
-      document.title = 'Situação não encontrada | Caí em um golpe. E agora?';
+      document.title = 'Situação não encontrada | VeriFix';
       return registerPageSpeechText(
         'Situação não encontrada. Use o botão Voltar e escolher outro golpe para escolher uma das orientações disponíveis.'
       );
     }
 
-    document.title = `${golpe.titulo} | Caí em um golpe. E agora?`;
+    document.title = `${golpe.titulo} | VeriFix`;
 
     const speechSections = [
       `Guia para a situação: ${golpe.titulo}.`,

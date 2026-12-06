@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    
+    <linearGradient id="boxSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#767676" />
+      <stop offset="50%" stop-color="#575757" />
+      <stop offset="100%" stop-color="#3c3c3c" />
+    </linearGradient>
+
+    <linearGradient id="boxTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b8b8b" />
+      <stop offset="100%" stop-color="#757575" />
+    </linearGradient>
+
+    <linearGradient id="boxInnerRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4e4e4e" />
+      <stop offset="100%" stop-color="#353535" />
+    </linearGradient>
+
+    <linearGradient id="boxInnerBottom" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6b6b6b" />
+      <stop offset="100%" stop-color="#4e4e4e" />
+    </linearGradient>
+
+    <linearGradient id="boxFront" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#8d8d8d" />
+      <stop offset="48%" stop-color="#767676" />
+      <stop offset="100%" stop-color="#5d5d5d" />
+    </linearGradient>
+
+    <linearGradient id="boxGloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03" />
+    </linearGradient>
+
+    
+    <linearGradient id="checkFront" x1="85%" y1="8%" x2="32%" y2="88%">
+      <stop offset="0%" stop-color="#5cd149" />
+      <stop offset="45%" stop-color="#32b040" />
+      <stop offset="100%" stop-color="#198732" />
+    </linearGradient>
+
+    <linearGradient id="checkTopCap" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#74db5c" />
+      <stop offset="100%" stop-color="#20963b" />
+    </linearGradient>
+
+    <linearGradient id="checkUnder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f6928" />
+      <stop offset="100%" stop-color="#094f1e" />
+    </linearGradient>
+
+    <linearGradient id="checkInnerSide" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3db849" />
+      <stop offset="60%" stop-color="#229136" />
+      <stop offset="100%" stop-color="#126927" />
+    </linearGradient>
+
+    
+    <clipPath id="frontFaceClip">
+      <path d="
+        M 116 86 L 382 56 Q 434 50 434 102 L 434 384 Q 434 436 382 442 L 116 476 Q 64 482 64 430 L 64 144 Q 64 92 116 86 Z
+        M 142 137 L 356 111 Q 384 108 384 136 L 384 360 Q 384 388 356 392 L 142 420 Q 114 424 114 396 L 114 168 Q 114 140 142 137 Z
+      " />
+    </clipPath>
+
+    <clipPath id="shadowClip">
+      <path d="
+        M 116 86 L 382 56 Q 434 50 434 102 L 434 384 Q 434 436 382 442 L 116 476 Q 64 482 64 430 L 64 144 Q 64 92 116 86 Z
+        M 142 137 L 348 112 L 348 346 Q 348 370 324 373 L 114 401 L 114 168 Q 114 140 142 137 Z
+      " />
+    </clipPath>
+
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="5" />
+    </filter>
+  </defs>
+
+  
+  <path fill="url(#boxSide)" d="
+    M 96 476 L 64 462 Q 24 444 24 396 L 24 126 Q 24 74 76 68 L 334 40 Q 372 36 410 58 L 382 70 L 90 105 L 90 450 Z
+  " />
+  <path fill="url(#boxTop)" d="
+    M 39 94 Q 49 71 76 68 L 334 40 Q 372 36 410 58 L 382 56 L 116 86 Q 82 90 68 112 Z
+  " />
+
+  
+  <path fill="url(#boxInnerRight)" d="
+    M 348 108 L 392 104 L 392 394 L 340 368 Q 348 360 348 346 Z
+  " />
+  <path fill="url(#boxInnerBottom)" d="
+    M 110 401 L 324 373 Q 338 371 344 364 L 380 388 L 360 402 L 110 432 Z
+  " />
+
+  
+  <path fill="url(#boxFront)" fill-rule="evenodd" d="
+    M 116 86 L 382 56 Q 434 50 434 102 L 434 384 Q 434 436 382 442 L 116 476 Q 64 482 64 430 L 64 144 Q 64 92 116 86 Z
+    M 142 137 L 356 111 Q 384 108 384 136 L 384 360 Q 384 388 356 392 L 142 420 Q 114 424 114 396 L 114 168 Q 114 140 142 137 Z
+  " />
+
+  
+  <g clip-path="url(#frontFaceClip)">
+    <path fill="url(#boxGloss)" d="
+      M 50 40 L 450 40 L 450 235 Q 250 275 50 350 Z
+    " />
+  </g>
+
+  
+  <path fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2.5" d="
+    M 116 87.5 L 382 57.5 Q 432.5 51.5 432.5 102 L 432.5 384 Q 432.5 434.5 382 440.5 L 116 474.5 Q 65.5 480.5 65.5 430 L 65.5 144 Q 65.5 93.5 116 87.5 Z
+  " />
+
+  
+  <g clip-path="url(#shadowClip)">
+    <polygon points="342,276 440,158 446,204 342,320" fill="#1a1a1a" fill-opacity="0.38" filter="url(#softShadow)" />
+  </g>
+
+  
+  
+  <polygon fill="url(#checkInnerSide)" points="409,28 443,42 266,271 232,257" />
+  
+  <polygon fill="url(#checkTopCap)" points="172,182 206,196 161,252 127,238" />
+  
+  <polygon fill="url(#checkUnder)" points="127,238 161,252 266,375 234,363" />
+
+  
+  <polygon fill="url(#checkFront)" points="206,196 266,271 443,42 488,96 266,375 161,252" />
+
+  
+  <polyline fill="none" stroke="#a6f092" stroke-opacity="0.55" stroke-width="2.5" stroke-linejoin="round" points="
+    161,252 206,196 266,271 443,42 488,96
+  " />
+</svg>
